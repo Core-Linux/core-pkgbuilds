@@ -1,8 +1,8 @@
 # Maintainer: m4teo.dev <m4teo.dev>
 
 pkgname=core-wallpapers
-pkgver=r7.5729630
-pkgrel=4
+pkgver=r11.191f430
+pkgrel=1
 pkgdesc="Core default wallpaper"
 arch=('any')
 url="https://github.com/Core-Linux/$pkgname"
