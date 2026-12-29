@@ -1,7 +1,7 @@
 # Maintainer: m4teo.dev <m4teo.dev>
 
 pkgname=core-wallpapers
-pkgver=r11.191f430
+pkgver=r12.6c8cf14
 pkgrel=1
 pkgdesc="Core default wallpaper"
 arch=('any')
